@@ -2,7 +2,10 @@
 const nextConfig = {
     reactStrictMode: true,
     images: {
-        domains: ['static.wixstatic.com','images.prismic.io'],
+        remotePatterns: [
+            { protocol: 'https', hostname: 'static.wixstatic.com' },
+            { protocol: 'https', hostname: 'images.prismic.io' },
+        ],
     },
 };
 
